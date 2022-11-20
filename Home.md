@@ -1,1 +1,1 @@
-Welcome to the MADDUS wiki!
+MADDUS의 위키입니다. 여기서는 구체적인 사용방법과, config.json 수정방법에 대해 서술합니다.
